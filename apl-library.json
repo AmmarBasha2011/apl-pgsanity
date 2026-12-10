@@ -3,7 +3,7 @@
  "package": "pgsanity",
  "version": "1.0.0",
  "title": "مكتبة pgsanity للغة APL",
- "description": "مكتبة pgsanity للغة APL. كلمات عربية للغة APL تلف حزمة pgsanity.",
+ "description": "فحص صياغة استعلامات SQL بأسماء عربية: الملفات والنصوص والتحقق.",
  "entry": "pgsanity_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
