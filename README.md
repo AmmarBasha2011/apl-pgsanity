@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة pgsanity للغة APL
 
 مكتبة pgsanity للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pgsanity`.
